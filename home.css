@@ -1,0 +1,322 @@
+html{
+    scroll-behavior: smooth;
+}
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: rgba(0, 0, 0, 0.726);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p, h1, h2, h3{
+    color: white;
+}
+
+.li_nav{
+    list-style: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+header {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px
+    
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo_Pom {
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.li_menu {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.li_menu > a > li {
+    font-weight: 600;
+    font-size: 20px;
+    text-decoration: none;
+    list-style: none;
+}
+
+.sec1 {
+    min-height: 912px; 
+    width: 100%;                          
+    display: flex;
+    align-items: center;         
+    background-image: url('img/054.png');
+    background-size: cover;
+    overflow: hidden;
+}
+
+.osnov {
+    position: absolute;
+    top: 50%;
+    left: 25%;
+    transform: translate(-30%, -50%);
+    font-size: 60px;
+    font-weight: 600;
+    text-align: center;
+    margin: 0;
+    padding: 0 20px;           
+    max-width: 700px;      
+    margin: 0 auto;      
+}
+.ava {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0 40px;
+    box-sizing: border-box;
+    margin-left: 500px;
+}
+.sec2 {
+    min-height: 1011px;
+    width: 100%;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(51, 51, 51);
+    overflow: hidden;
+    background-size: cover;
+}
+
+.ymen_2 {
+    width: 100%;
+    max-width: 1080px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.ymen_2 h2 {
+    font-size: 50px;
+}
+
+.ymen {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 900px; 
+    height: auto;
+    padding: 50px 0;
+    margin-bottom: 30px;
+}
+
+.ymen > div {
+    background-color: rgba(0, 0, 0, 0.055);
+    width: 300px;
+    height: 400px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.562) ;
+}
+.lihci{
+    list-style: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+}
+.htmlli{
+    padding: 20px  20px 20px 20px;
+    margin: 20px;
+    line-height: 1.8;
+}
+.html_li{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}   
+.imghtml{
+    width: 100px;
+}
+.html{
+    display: block;
+    align-items: center;
+    align-content: center;  
+}
+.javascript{
+    display: block;
+    align-items: center;
+    align-content: center;  
+    line-height: 2.7;
+    
+}
+.javascript > p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+}
+.python{
+    display: block;
+    align-content: center;
+    line-height: 2.4;
+    
+}
+.python > img{
+    margin-top: -50px;
+    margin-bottom: 30px;
+}
+.sec3{
+     min-height: 1080px;
+    width: 100%;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-size: cover;
+}
+.sec3 > h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    margin-bottom: 130px;
+}
+.project1{
+    background-color: rgba(0, 0, 0, 0.055);
+    width: 300px;
+    height: 400px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.562) ;
+    transition: transform 0.5s ease;
+}
+.project1:hover{
+    transform: scale(1.2);
+}
+.project-list{
+    display: flex;
+    gap: 50px;
+    margin-top: 50px;
+    
+}
+.sec4 {
+    min-height: 830px;
+    width: 1861px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+    background-color: #222;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.562);
+    position: relative; 
+    overflow: hidden;  
+}
+
+.sec4::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: url(img/sunset-shader.1920x1080.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    filter: blur(3px);
+    z-index: 1;
+    transform: scale(1.05);
+}
+.sec4 > * {
+    position: relative;
+    z-index: 2;
+    color: white; 
+    text-align: center;
+}
+
+.contact-content {
+  background: rgba(0, 0, 0, 0.301);
+  backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  color: #e0e7ff;
+}
+
+.contact-content h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, white);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.contact-content h2 {
+  font-size: 24px;
+  margin: 16px 0;
+  color: #ffffff;
+}
+
+.contact-content p {
+  margin: 12px 0;
+  font-size: 18px;
+}
+
+.social-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.social-buttons a {
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: white;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(8px);
+}
+
+
+
+footer{
+    display: flex;
+    width: 100%;
+    height: 200px;
+    background-color: rgba(0, 0, 0, 0.39);
+    justify-content: center;
+    gap: 100px;
+}
+.but-contact{
+  display: flex;  
+  gap: 10px;
+}
+.logo_fut_div{
+    display: flex;
+    align-items: center;
+}
